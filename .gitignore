@@ -1,0 +1,12 @@
+# Local verification artifacts
+*-check.png
+*-populated-check.png
+*-mobile-check.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependency folders should not be needed for this static site
+node_modules/
