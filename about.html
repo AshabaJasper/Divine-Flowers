@@ -4,41 +4,217 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Our Story | Divine Flowers</title>
+    <meta name="description" content="Discover the Divine Flowers story — orchid-inspired landscaping, garden design, and floral artistry rooted in grace and craft.">
     <link rel="icon" href="Images/Divine%20Flowers%20Logo.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mulish:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=6">
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header inner" data-header>
-      <nav class="nav-shell">
-        <a class="brand" href="index.html"><img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo"><span><strong>Divine</strong><small>Flowers</small></span></a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-nav-toggle><span class="sr-only">Open menu</span><span></span><span></span><span></span></button>
-        <div class="nav-links" id="primary-menu" data-nav-menu><a href="services.html">What We Create</a><a href="browse.html">Browse Work</a><a href="about.html" aria-current="page">Our Story</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html#quote">Request a Quote</a></div>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Divine Flowers home">
+          <img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo">
+          <span><strong>Divine</strong><small>Flowers</small></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-nav-toggle>
+          <span class="sr-only">Open menu</span><span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="primary-menu" data-nav-menu>
+          <a href="services.html">What We Create</a>
+          <a href="browse.html">Browse Work</a>
+          <a href="about.html" aria-current="page">Our Story</a>
+          <a href="journal.html">Journal</a>
+          <a href="contact.html">Contact</a>
+          <a class="nav-cta" href="contact.html#quote">Request a Quote</a>
+        </div>
       </nav>
     </header>
-    <main>
-      <section class="page-hero">
-        <div class="page-hero-copy reveal">
-          <p class="section-kicker">Our Story</p>
-          <h1>The orchid is our signature of grace.</h1>
-          <p>Divine Flowers was shaped around a simple belief: a space can feel calm, generous and unforgettable when every living detail is considered.</p>
+
+    <main id="main">
+      <section class="about-hero" aria-labelledby="about-title">
+        <div class="about-hero-media" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=2400&q=85" alt="" width="2400" height="1600" fetchpriority="high">
+          <div class="about-hero-scrim"></div>
+        </div>
+        <div class="about-hero-inner reveal">
+          <p class="script-line script-line-light">Our Story</p>
+          <h1 id="about-title">The orchid is our signature of grace.</h1>
+          <p class="about-hero-lead">Divine Flowers was shaped around a simple belief: a space can feel calm, generous, and unforgettable when every living detail is considered.</p>
         </div>
       </section>
-      <section class="section">
-        <div class="story-grid">
-          <img class="reveal" src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1100&q=82" alt="Florist hands arranging flowers in a studio">
-          <div class="copy-panel reveal">
-            <h2>Artisans of living spaces.</h2>
-            <p>Our sample studio story centers on botanical craft, attentive client care and the orchid as a symbol of refined beauty. The Divine Flowers team is imagined here as a small studio of designers, gardeners and floral artisans serving elegant homes, intimate events and hospitality spaces.</p>
-            <p>Final founder details, team portraits, credentials, awards and press mentions can be added once the client supplies them.</p>
+
+      <section class="section about-intro" aria-labelledby="about-intro-title">
+        <div class="about-intro-layout">
+          <div class="about-collage reveal">
+            <figure class="about-collage-main">
+              <img src="https://images.unsplash.com/photo-1516205651411-aef33a44f7c2?auto=format&fit=crop&w=1200&q=82" alt="Florist hands arranging flowers in a studio">
+            </figure>
+            <figure class="about-collage-accent about-collage-accent-one">
+              <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=82" alt="Elegant orchid-inspired floral arrangement">
+            </figure>
+            <figure class="about-collage-accent about-collage-accent-two">
+              <img src="https://images.unsplash.com/photo-1606041008023-472dfb5e530f?auto=format&fit=crop&w=800&q=82" alt="Lush planted garden in soft natural light">
+            </figure>
+            <div class="about-collage-badge" aria-hidden="true">
+              <span>Est.</span>
+              <strong>2026</strong>
+            </div>
+          </div>
+          <div class="about-intro-copy reveal">
+            <p class="section-kicker">Artisans of living spaces</p>
+            <h2 id="about-intro-title">Where gardens, florals, and care meet.</h2>
+            <p>Our studio story centers on botanical craft, attentive client care, and the orchid as a symbol of refined beauty. Divine Flowers is imagined as a small team of designers, gardeners, and floral artisans serving elegant homes, intimate events, and hospitality spaces across Kampala, Wakiso, and Entebbe.</p>
+            <p>Every border we plant, every orchid we place, and every courtyard we compose is guided by calm precision — the same quiet luxury you feel when a garden first comes into bloom.</p>
+            <ul class="about-checklist">
+              <li>Landscape design and garden build</li>
+              <li>Orchid-led floral styling</li>
+              <li>Event florals and ongoing grounds care</li>
+            </ul>
             <a class="btn btn-primary" href="contact.html#quote">Meet us through a project</a>
           </div>
         </div>
       </section>
+
+      <section class="about-quote-band" aria-label="Brand philosophy">
+        <blockquote class="about-quote reveal">
+          <p>We do not rush beauty. We compose it — petal by petal, path by path, season by season.</p>
+        </blockquote>
+      </section>
+
+      <section class="section about-meaning" aria-labelledby="about-meaning-title">
+        <div class="about-meaning-head reveal">
+          <p class="section-kicker">The Orchid</p>
+          <h2 id="about-meaning-title">Why the orchid defines us.</h2>
+          <p>Rare, graceful, and quietly commanding — the orchid mirrors how we approach every garden and floral installation.</p>
+        </div>
+        <div class="about-meaning-grid">
+          <article class="about-meaning-card reveal">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1731960394694-45a7ca86bf9f?auto=format&fit=crop&w=900&q=82" alt="Close-up of a delicate orchid bloom">
+            </figure>
+            <div>
+              <span>01</span>
+              <h3>Refined restraint</h3>
+              <p>Like the orchid, our work is never loud. It draws the eye through form, texture, and light — not excess.</p>
+            </div>
+          </article>
+          <article class="about-meaning-card reveal">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1712766671299-4339f34ec97c?auto=format&fit=crop&w=900&q=82" alt="Soft purple and cream flowers in a garden setting">
+            </figure>
+            <div>
+              <span>02</span>
+              <h3>Living artistry</h3>
+              <p>Gardens and florals are never finished objects. We design for growth, seasonality, and the way spaces evolve.</p>
+            </div>
+          </article>
+          <article class="about-meaning-card reveal">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=900&q=82" alt="Sunlit meadow with wildflowers">
+            </figure>
+            <div>
+              <span>03</span>
+              <h3>Generous calm</h3>
+              <p>Our clients come to us for spaces that feel serene and welcoming — places where beauty feels effortless.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-studio" aria-labelledby="about-studio-title">
+        <div class="about-studio-layout">
+          <div class="about-studio-copy reveal">
+            <p class="section-kicker">The Studio</p>
+            <h2 id="about-studio-title">A small team, a wide craft.</h2>
+            <p>From first consultation to final bloom, Divine Flowers brings together landscape designers, planting specialists, and floral stylists who share one standard: work that feels considered, warm, and unmistakably yours.</p>
+            <p>Founder details, team portraits, credentials, and press mentions can be added here once confirmed — the layout is ready for real photography and bios.</p>
+            <div class="about-stats">
+              <div><strong>6</strong><span>Core services</span></div>
+              <div><strong>3</strong><span>Regions served</span></div>
+              <div><strong>1</strong><span>Signature bloom</span></div>
+            </div>
+          </div>
+          <div class="about-studio-grid reveal">
+            <figure><img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=82" alt="Gardener tending to landscaped plants"></figure>
+            <figure><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=82" alt="Wedding floral arrangement on a ceremony table"></figure>
+            <figure><img src="https://images.unsplash.com/photo-1602615576820-ea14cf3e476a?auto=format&fit=crop&w=900&q=82" alt="Hands planting in rich garden soil"></figure>
+            <figure class="about-studio-panel">
+              <img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo mark">
+              <p>Where Gardens Become Divine.</p>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band">
+        <div class="cta-panel reveal">
+          <p class="script-line">Begin beautifully.</p>
+          <h2>Ready to shape your space with us?</h2>
+          <a class="btn btn-primary" href="contact.html#quote">Request a Quote</a>
+        </div>
+      </section>
     </main>
-    <footer class="site-footer mini"><div class="footer-bottom"><span>&copy; 2026 Divine Flowers.</span><a href="contact.html">Contact</a></div></footer>
-    <script src="js/app.js" defer></script>
+
+    <footer class="site-footer">
+      <div class="footer-orchid" aria-hidden="true">Divine</div>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="Divine Flowers home">
+            <img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo">
+          </a>
+          <p class="footer-tagline">Where Gardens Become Divine.</p>
+          <div class="connect-row footer-connect" aria-label="Social media">
+            <a class="connect-link" href="https://instagram.com/divineflowers.studio" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="connect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c9a86a" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm5.75-3.9a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25z"/></svg></a>
+            <a class="connect-link" href="https://facebook.com/divineflowers.studio" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="connect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c9a86a" d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.2-1.5 1.5-1.5H17V5.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H8v3h2.3v8h3.2z"/></svg></a>
+            <a class="connect-link" href="https://wa.me/256780456123" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="connect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c9a86a" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 6.8 12.1l-.3.5-.2.7.3 1.8-1.9-.5-.7-.2-.5.3A8 8 0 1 1 12 4zm-2.9 4.2c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.2-.1-.5-.2s-1.4-.7-1.6-.8-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1c-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.1-.3.2-.5.1-.2 0-.4 0-.5s-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5z"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer navigation">
+          <h2>Explore</h2>
+          <a href="index.html">Home</a>
+          <a href="services.html">What We Create</a>
+          <a href="browse.html">Browse Work</a>
+          <a href="about.html">Our Story</a>
+          <a href="journal.html">Journal</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-col" aria-label="Footer services">
+          <h2>Services</h2>
+          <a href="services.html#landscape">Landscape Design &amp; Build</a>
+          <a href="services.html#orchids">Orchid &amp; Floral Styling</a>
+          <a href="services.html#events">Event &amp; Wedding Florals</a>
+          <a href="services.html#care">Grounds Care &amp; Maintenance</a>
+        </nav>
+        <div class="footer-col footer-contact">
+          <h2>Contact</h2>
+          <a href="tel:+256700123456">+256 700 123 456</a>
+          <a href="mailto:hello@divineflowers.studio">hello@divineflowers.studio</a>
+          <p>Kampala, Wakiso, Entebbe and nearby estates</p>
+          <p>Monday to Saturday, 8:30 AM to 5:30 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Divine Flowers. All rights reserved.</span>
+        <nav class="footer-legal" aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility Statement</a>
+        </nav>
+      </div>
+    </footer>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="floating-actions">
+      <button type="button" class="fab fab-top" data-back-to-top aria-label="Back to top">
+        <svg class="fab-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 12l6-6 6 6"/></svg>
+      </button>
+      <a class="fab fab-whatsapp" href="https://wa.me/256780456123" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg class="fab-icon fab-icon-whatsapp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      </a>
+    </div>
+    <script src="js/app.js?v=6" defer></script>
   </body>
 </html>

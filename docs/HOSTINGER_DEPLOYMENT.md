@@ -14,6 +14,8 @@ Upload these items to Hostinger `public_html`:
 
 No `npm install`, build command, Node server, database, or framework runtime is required.
 
+After any site update, re-upload all HTML files plus the full `css/` and `js/` folders so social icons and the WhatsApp button stay in sync.
+
 ## Local Preview
 
 From the project root:

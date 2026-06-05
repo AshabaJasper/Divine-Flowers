@@ -10,3 +10,5 @@ Thumbs.db
 
 # Dependency folders should not be needed for this static site
 node_modules/
+
+.vercel

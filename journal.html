@@ -4,37 +4,298 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Journal | Divine Flowers</title>
+    <meta name="description" content="Seasonal notes on orchid care, garden inspiration, event florals, and studio life from Divine Flowers.">
     <link rel="icon" href="Images/Divine%20Flowers%20Logo.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mulish:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=6">
   </head>
-  <body>
+  <body class="journal-page">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header inner" data-header>
-      <nav class="nav-shell">
-        <a class="brand" href="index.html"><img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo"><span><strong>Divine</strong><small>Flowers</small></span></a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-nav-toggle><span class="sr-only">Open menu</span><span></span><span></span><span></span></button>
-        <div class="nav-links" id="primary-menu" data-nav-menu><a href="services.html">What We Create</a><a href="browse.html">Browse Work</a><a href="about.html">Our Story</a><a href="journal.html" aria-current="page">Journal</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html#quote">Request a Quote</a></div>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Divine Flowers home">
+          <img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo">
+          <span><strong>Divine</strong><small>Flowers</small></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" data-nav-toggle>
+          <span class="sr-only">Open menu</span><span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="primary-menu" data-nav-menu>
+          <a href="services.html">What We Create</a>
+          <a href="browse.html">Browse Work</a>
+          <a href="about.html">Our Story</a>
+          <a href="journal.html" aria-current="page">Journal</a>
+          <a href="contact.html">Contact</a>
+          <a class="nav-cta" href="contact.html#quote">Request a Quote</a>
+        </div>
       </nav>
     </header>
-    <main>
-      <section class="page-hero">
-        <div class="page-hero-copy reveal">
-          <p class="section-kicker">Journal</p>
-          <h1>Seasonal notes from the Divine Flowers studio.</h1>
-          <p>Care rituals, garden inspiration, orchid guidance and behind-the-scenes project notes for homeowners, planners and floral romantics.</p>
+
+    <main id="main">
+      <section class="journal-hero" aria-labelledby="journal-title">
+        <div class="journal-hero-media" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=2400&q=85" alt="" width="2400" height="1600" fetchpriority="high">
+          <div class="journal-hero-scrim"></div>
+        </div>
+        <div class="journal-hero-inner reveal">
+          <p class="script-line script-line-light">The Journal</p>
+          <h1 id="journal-title">Seasonal notes from the studio.</h1>
+          <p class="journal-hero-lead">Care rituals, garden inspiration, orchid guidance and behind-the-scenes project notes for homeowners, planners and floral romantics.</p>
         </div>
       </section>
-      <section class="section">
-        <div class="journal-grid">
-          <article class="journal-card reveal"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=82" alt="Soft flowers in natural light"><div><p>Orchid Care</p><h2>How to let orchids feel luxurious, not fragile.</h2><a class="text-link" href="contact.html">Ask about orchids</a></div></article>
-          <article class="journal-card reveal"><img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1000&q=82" alt="Garden path with planted borders"><div><p>Seasonal Gardens</p><h2>Choosing a soft palette for warm-weather borders.</h2><a class="text-link" href="browse.html">Browse garden work</a></div></article>
-          <article class="journal-card reveal"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=82" alt="Elegant wedding flower arrangement"><div><p>Events</p><h2>What happens before the first flower arrives.</h2><a class="text-link" href="services.html#events">Explore event florals</a></div></article>
+
+      <section class="journal-toolbar section-tight" aria-label="Browse journal notes">
+        <div class="journal-toolbar-inner reveal">
+          <label class="journal-search" for="journal-search">
+            <span class="sr-only">Search journal notes</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+            <input id="journal-search" type="search" placeholder="Search notes…" autocomplete="off" data-journal-search>
+          </label>
+          <div class="filter-bar journal-filters" role="toolbar" aria-label="Journal categories">
+            <button class="filter-chip is-active" type="button" data-journal-filter="all">All Notes</button>
+            <button class="filter-chip" type="button" data-journal-filter="orchid-care">Orchid Care</button>
+            <button class="filter-chip" type="button" data-journal-filter="gardens">Gardens</button>
+            <button class="filter-chip" type="button" data-journal-filter="events">Events</button>
+            <button class="filter-chip" type="button" data-journal-filter="studio">Studio</button>
+          </div>
+          <p class="journal-result-count" data-journal-count aria-live="polite">Showing 6 notes</p>
+        </div>
+      </section>
+
+      <section class="section journal-featured-wrap" aria-labelledby="featured-note-title">
+        <article class="journal-featured reveal" data-journal-card data-category="orchid-care" data-search="orchid care luxurious fragile light watering studio">
+          <button class="journal-featured-media" type="button" data-journal-open="orchid-luxury" aria-label="Read: How to let orchids feel luxurious, not fragile">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=82" alt="Soft flowers in natural garden light">
+            <span class="journal-card-tag">Featured · Orchid Care</span>
+          </button>
+          <div class="journal-featured-copy">
+            <p class="section-kicker">Editor's pick</p>
+            <h2 id="featured-note-title">How to let orchids feel luxurious, not fragile.</h2>
+            <p class="journal-excerpt">Orchids reward calm attention. The difference between a nervous plant and a serene centrepiece is rarely about fuss — it is about light, air, and restraint.</p>
+            <div class="journal-meta">
+              <time datetime="2026-05-12">12 May 2026</time>
+              <span>5 min read</span>
+            </div>
+            <button class="btn btn-primary" type="button" data-journal-open="orchid-luxury">Read the full note</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="section journal-feed">
+        <div class="journal-grid-v2" data-journal-grid>
+          <article class="journal-card-v2 reveal" data-journal-card data-category="gardens" data-search="seasonal gardens palette warm weather borders planting lilac cream">
+            <button class="journal-card-v2-media" type="button" data-journal-open="seasonal-borders" aria-label="Read: Choosing a soft palette for warm-weather borders">
+              <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1100&q=82" alt="Garden path with planted borders in soft light">
+              <span class="journal-card-tag">Gardens</span>
+            </button>
+            <div class="journal-card-v2-body">
+              <div class="journal-meta"><time datetime="2026-04-28">28 Apr 2026</time><span>4 min read</span></div>
+              <h2>Choosing a soft palette for warm-weather borders.</h2>
+              <p class="journal-excerpt">Cream, blush, sage and orchid lilac — how we compose planting that feels luminous rather than loud in the Ugandan sun.</p>
+              <button class="text-link journal-read-btn" type="button" data-journal-open="seasonal-borders">Read note</button>
+            </div>
+          </article>
+
+          <article class="journal-card-v2 reveal" data-journal-card data-category="events" data-search="events wedding florals ceremony planning timeline delivery">
+            <button class="journal-card-v2-media" type="button" data-journal-open="event-timeline" aria-label="Read: What happens before the first flower arrives">
+              <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1100&q=82" alt="Elegant wedding flower arrangement">
+              <span class="journal-card-tag">Events</span>
+            </button>
+            <div class="journal-card-v2-body">
+              <div class="journal-meta"><time datetime="2026-04-14">14 Apr 2026</time><span>6 min read</span></div>
+              <h2>What happens before the first flower arrives.</h2>
+              <p class="journal-excerpt">A calm look at how we plan ceremony florals — mood boards, site visits, refrigeration, and the quiet choreography of install day.</p>
+              <button class="text-link journal-read-btn" type="button" data-journal-open="event-timeline">Read note</button>
+            </div>
+          </article>
+
+          <article class="journal-card-v2 reveal" data-journal-card data-category="orchid-care" data-search="orchid repotting roots bark mix drainage home styling">
+            <button class="journal-card-v2-media" type="button" data-journal-open="orchid-repot" aria-label="Read: When to repot without disturbing the bloom">
+              <img src="https://images.unsplash.com/photo-1731960394694-45a7ca86bf9f?auto=format&fit=crop&w=1100&q=82" alt="Close-up of an orchid bloom">
+              <span class="journal-card-tag">Orchid Care</span>
+            </button>
+            <div class="journal-card-v2-body">
+              <div class="journal-meta"><time datetime="2026-03-22">22 Mar 2026</time><span>3 min read</span></div>
+              <h2>When to repot without disturbing the bloom.</h2>
+              <p class="journal-excerpt">Repotting does not have to feel risky. We share the signs we look for and the gentle rhythm that keeps roots healthy.</p>
+              <button class="text-link journal-read-btn" type="button" data-journal-open="orchid-repot">Read note</button>
+            </div>
+          </article>
+
+          <article class="journal-card-v2 reveal" data-journal-card data-category="studio" data-search="studio morning consultation garden design process client">
+            <button class="journal-card-v2-media" type="button" data-journal-open="studio-morning" aria-label="Read: A morning in the studio before a garden consult">
+              <img src="https://images.unsplash.com/photo-1516205651411-aef33a44f7c2?auto=format&fit=crop&w=1100&q=82" alt="Florist hands arranging flowers">
+              <span class="journal-card-tag">Studio</span>
+            </button>
+            <div class="journal-card-v2-body">
+              <div class="journal-meta"><time datetime="2026-03-08">8 Mar 2026</time><span>4 min read</span></div>
+              <h2>A morning in the studio before a garden consult.</h2>
+              <p class="journal-excerpt">Sample pages, stem conditioning, and the questions we ask ourselves before we ever knock on a client's gate.</p>
+              <button class="text-link journal-read-btn" type="button" data-journal-open="studio-morning">Read note</button>
+            </div>
+          </article>
+
+          <article class="journal-card-v2 reveal" data-journal-card data-category="gardens" data-search="courtyard shade planting ferns paths small gardens urban">
+            <button class="journal-card-v2-media" type="button" data-journal-open="courtyard-shade" aria-label="Read: Courtyard shade without losing romance">
+              <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=1100&q=82" alt="Shaded courtyard with lush planting">
+              <span class="journal-card-tag">Gardens</span>
+            </button>
+            <div class="journal-card-v2-body">
+              <div class="journal-meta"><time datetime="2026-02-19">19 Feb 2026</time><span>5 min read</span></div>
+              <h2>Courtyard shade without losing romance.</h2>
+              <p class="journal-excerpt">Low-light corners can still feel lush. Ferns, soft paths, and reflective surfaces are some of our favourite tools.</p>
+              <button class="text-link journal-read-btn" type="button" data-journal-open="courtyard-shade">Read note</button>
+            </div>
+          </article>
+
+          <article class="journal-card-v2 reveal" data-journal-card data-category="events" data-search="tablescape dining flowers candles event styling reception">
+            <button class="journal-card-v2-media" type="button" data-journal-open="tablescape-glow" aria-label="Read: Tablescapes that glow after sunset">
+              <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=1100&q=82" alt="Floral tablescape in pink and cream tones">
+              <span class="journal-card-tag">Events</span>
+            </button>
+            <div class="journal-card-v2-body">
+              <div class="journal-meta"><time datetime="2026-02-02">2 Feb 2026</time><span>4 min read</span></div>
+              <h2>Tablescapes that glow after sunset.</h2>
+              <p class="journal-excerpt">Candle height, stem length, and the way gold catches light — small decisions that make evening florals feel cinematic.</p>
+              <button class="text-link journal-read-btn" type="button" data-journal-open="tablescape-glow">Read note</button>
+            </div>
+          </article>
+        </div>
+        <p class="journal-empty reveal" data-journal-empty hidden>No notes match your search. Try another category or clear the search field.</p>
+      </section>
+
+      <section class="journal-subscribe" aria-labelledby="subscribe-title">
+        <div class="journal-subscribe-inner reveal">
+          <div>
+            <p class="script-line script-line-light">Stay in bloom</p>
+            <h2 id="subscribe-title">Receive seasonal notes by email.</h2>
+            <p class="journal-subscribe-copy">Garden care, orchid tips, and event inspiration — a quiet letter from the studio, a few times each season.</p>
+          </div>
+          <form class="journal-subscribe-form" data-newsletter-form novalidate>
+            <label class="sr-only" for="journal-email">Email address</label>
+            <input id="journal-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+            <p class="form-note" data-newsletter-note aria-live="polite"></p>
+          </form>
         </div>
       </section>
     </main>
-    <footer class="site-footer mini"><div class="footer-bottom"><span>&copy; 2026 Divine Flowers.</span><a href="contact.html">Contact</a></div></footer>
-    <script src="js/app.js" defer></script>
+
+    <div hidden data-journal-store>
+      <article id="journal-orchid-luxury" data-title="How to let orchids feel luxurious, not fragile." data-category="Orchid Care" data-date="2026-05-12" data-read="5 min read" data-image="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=82" data-image-alt="Soft flowers in natural garden light">
+        <p>Orchids have a reputation for being temperamental. In our studio, we find the opposite is true when the environment is considered with a light touch. Luxury, in orchid terms, means clarity — bright indirect light, gentle air movement, and watering that follows the plant rather than the calendar.</p>
+        <p>Place orchids where they receive morning light and afternoon shade. We prefer east-facing windowsills, shaded verandas, and interior tables set back from harsh glass. If leaves look silver-green and firm, you are close to the right balance.</p>
+        <p>Water when roots turn silvery-white, not on a fixed weekly schedule. Pour slowly, let water run through, and never leave the crown sitting in moisture overnight. A restrained feed every few weeks during active growth is enough.</p>
+        <p>When an orchid is composed as a styling piece, we choose one bloom-forward stem and let negative space do the rest. That is the Divine Flowers way — serene, not crowded.</p>
+      </article>
+      <article id="journal-seasonal-borders" data-title="Choosing a soft palette for warm-weather borders." data-category="Gardens" data-date="2026-04-28" data-read="4 min read" data-image="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1400&q=82" data-image-alt="Garden path with planted borders">
+        <p>Warm-weather borders should feel like they were always meant to be there — as if the garden simply decided to become more generous. We begin with a base of sage, cream, and dusty green foliage before introducing blush, orchid lilac, and antique gold accents.</p>
+        <p>In Kampala and Wakiso, heat and rainfall rhythm matter. We favour plants that recover gracefully after storms and still look composed in midday sun. Layer heights so the eye travels: low ground cover, mid-height texture, and one or two vertical notes.</p>
+        <p>Soft palettes do not mean timid gardens. They mean disciplined colour. When the planting is calm, the architecture of paths, edges, and courtyards can shine.</p>
+      </article>
+      <article id="journal-event-timeline" data-title="What happens before the first flower arrives." data-category="Events" data-date="2026-04-14" data-read="6 min read" data-image="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=82" data-image-alt="Elegant wedding flower arrangement">
+        <p>Event florals begin long before buckets leave the studio. We start with the feeling you want guests to carry home — intimate, celebratory, serene — and reverse-engineer from there.</p>
+        <p>Site visits reveal light, wind, access, and timing. A ceremony arch in open sun asks different questions than a candlelit reception. We confirm refrigeration, delivery windows, and backup stems before anything is ordered.</p>
+        <p>On install day, the studio moves quietly. Florals are conditioned, transported flat, and assembled on site with the same care we would give a permanent garden. The goal is that guests notice the mood, not the logistics.</p>
+      </article>
+      <article id="journal-orchid-repot" data-title="When to repot without disturbing the bloom." data-category="Orchid Care" data-date="2026-03-22" data-read="3 min read" data-image="https://images.unsplash.com/photo-1731960394694-45a7ca86bf9f?auto=format&fit=crop&w=1400&q=82" data-image-alt="Close-up of an orchid bloom">
+        <p>Repot when bark breaks down, roots circle tightly, or the plant becomes top-heavy — not because the calendar says so. If a bloom spike is present, work gently and avoid disturbing active roots more than necessary.</p>
+        <p>Choose a pot only slightly larger than the root mass. Fresh bark, clean snips, and a day of lighter watering afterwards help the plant settle without shock.</p>
+      </article>
+      <article id="journal-studio-morning" data-title="A morning in the studio before a garden consult." data-category="Studio" data-date="2026-03-08" data-read="4 min read" data-image="https://images.unsplash.com/photo-1516205651411-aef33a44f7c2?auto=format&fit=crop&w=1400&q=82" data-image-alt="Florist hands arranging flowers">
+        <p>Our mornings begin with stems in water and pages spread open. Before a garden consult, we review photos, sun paths, and the client's words — what they said, and what they paused before saying.</p>
+        <p>We pack sample palettes, measure nothing too early, and leave room for the site to speak. The best gardens start as conversations, not conclusions.</p>
+      </article>
+      <article id="journal-courtyard-shade" data-title="Courtyard shade without losing romance." data-category="Gardens" data-date="2026-02-19" data-read="5 min read" data-image="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=1400&q=82" data-image-alt="Shaded courtyard with lush planting">
+        <p>Shaded courtyards invite intimacy. We use ferns, textured foliage, and pale stone to bounce light inward. Mirrors and water — used sparingly — can deepen the sense of space without clutter.</p>
+        <p>The mistake is to fight the shade. Work with it. Soft planting, gentle paths, and one luminous floral moment often feel more luxurious than a sun-demanding border ever could.</p>
+      </article>
+      <article id="journal-tablescape-glow" data-title="Tablescapes that glow after sunset." data-category="Events" data-date="2026-02-02" data-read="4 min read" data-image="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=1400&q=82" data-image-alt="Floral tablescape in pink and cream tones">
+        <p>Evening tablescapes are lit twice — once by candles, once by how florals catch that light. We keep stems low enough for conversation and high enough for drama at the edges.</p>
+        <p>Gold vessels, cream linens, and orchid tones feel especially warm after dark. We test arrangements at dusk, not only at noon, because that is when your guests will see them.</p>
+      </article>
+    </div>
+
+    <dialog class="journal-reader" data-journal-dialog aria-labelledby="journal-reader-title">
+      <div class="journal-reader-shell">
+        <button class="journal-reader-close" type="button" data-journal-close aria-label="Close article">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        </button>
+        <figure class="journal-reader-hero">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=82" alt="Soft flowers in natural garden light" data-journal-reader-img width="1400" height="900">
+          <figcaption class="journal-card-tag" data-journal-reader-category></figcaption>
+        </figure>
+        <div class="journal-reader-body">
+          <div class="journal-meta" data-journal-reader-meta></div>
+          <h2 id="journal-reader-title" data-journal-reader-title></h2>
+          <div class="journal-reader-content" data-journal-reader-content></div>
+          <div class="journal-reader-actions">
+            <a class="btn btn-primary" href="contact.html#quote">Ask about this topic</a>
+            <button class="btn btn-outline-dark" type="button" data-journal-close>Close note</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="footer-orchid" aria-hidden="true">Divine</div>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html" aria-label="Divine Flowers home">
+            <img src="Images/Divine%20Flowers%20Logo.png" alt="Divine Flowers logo">
+          </a>
+          <p class="footer-tagline">Where Gardens Become Divine.</p>
+          <div class="connect-row footer-connect" aria-label="Social media">
+            <a class="connect-link" href="https://instagram.com/divineflowers.studio" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="connect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c9a86a" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm5.75-3.9a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25z"/></svg></a>
+            <a class="connect-link" href="https://facebook.com/divineflowers.studio" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="connect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c9a86a" d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.2-1.5 1.5-1.5H17V5.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V11H8v3h2.3v8h3.2z"/></svg></a>
+            <a class="connect-link" href="https://wa.me/256780456123" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="connect-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c9a86a" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 6.8 12.1l-.3.5-.2.7.3 1.8-1.9-.5-.7-.2-.5.3A8 8 0 1 1 12 4zm-2.9 4.2c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.2-.1-.5-.2s-1.4-.7-1.6-.8-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1c-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.1-.3.2-.5.1-.2 0-.4 0-.5s-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5z"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-col" aria-label="Footer navigation">
+          <h2>Explore</h2>
+          <a href="index.html">Home</a>
+          <a href="services.html">What We Create</a>
+          <a href="browse.html">Browse Work</a>
+          <a href="about.html">Our Story</a>
+          <a href="journal.html">Journal</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-col" aria-label="Footer services">
+          <h2>Services</h2>
+          <a href="services.html#landscape">Landscape Design &amp; Build</a>
+          <a href="services.html#orchids">Orchid &amp; Floral Styling</a>
+          <a href="services.html#events">Event &amp; Wedding Florals</a>
+          <a href="services.html#care">Grounds Care &amp; Maintenance</a>
+        </nav>
+        <div class="footer-col footer-contact">
+          <h2>Contact</h2>
+          <a href="tel:+256700123456">+256 700 123 456</a>
+          <a href="mailto:hello@divineflowers.studio">hello@divineflowers.studio</a>
+          <p>Kampala, Wakiso, Entebbe and nearby estates</p>
+          <p>Monday to Saturday, 8:30 AM to 5:30 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Divine Flowers. All rights reserved.</span>
+        <nav class="footer-legal" aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility Statement</a>
+        </nav>
+      </div>
+    </footer>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="floating-actions">
+      <button type="button" class="fab fab-top" data-back-to-top aria-label="Back to top">
+        <svg class="fab-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M6 12l6-6 6 6"/></svg>
+      </button>
+      <a class="fab fab-whatsapp" href="https://wa.me/256780456123" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg class="fab-icon fab-icon-whatsapp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      </a>
+    </div>
+    <script src="js/app.js?v=6" defer></script>
   </body>
 </html>

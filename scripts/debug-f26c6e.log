@@ -1,0 +1,2 @@
+{"sessionId":"f26c6e","runId":"pre-fix-agent","timestamp":1780576491061,"hypothesisId":"setup","location":"probe.mjs","message":"local server started","data":{"port":8765}}
+{"sessionId":"f26c6e","runId":"pre-fix-agent","timestamp":1780576497500,"hypothesisId":"H3","location":"probe.mjs","message":"final snapshot","data":{"socialLinks":0,"socialInnerLen":0,"socialDisplay":null,"socialW":0,"fabChildCount":0,"backToTopFound":false,"backToTopDisplay":null,"backToTopVisibleClass":false,"whatsappW":0,"scrollY":0}}

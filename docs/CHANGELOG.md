@@ -2,6 +2,8 @@
 
 ## 2026-06-04
 
+- Reorganised `docs/README.md` into a full documentation index with reading paths and maintenance rules.
+- Expanded `PROJECT_BRAIN.md` with table of contents, brand tables, site structure, and demo-content summary.
 - Created the project brain documentation structure.
 - Established the static Hostinger-friendly implementation direction.
 - Captured the supplied Divine Flowers logo as the core brand asset.

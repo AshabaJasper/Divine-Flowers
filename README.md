@@ -120,11 +120,8 @@ The site follows the Divine Flowers PRD:
 
 ## Documentation
 
-Start with:
+Full documentation lives in [`docs/`](docs/README.md). Start with:
 
-- `docs/PROJECT_BRAIN.md`
-- `docs/AI_INSTRUCTIONS.md`
-- `docs/EDITING_GUIDE.md`
-- `docs/IMAGE_MANIFEST.md`
-- `docs/FORM_INTEGRATION.md`
-- `docs/LAUNCH_CHECKLIST.md`
+- [`docs/PROJECT_BRAIN.md`](docs/PROJECT_BRAIN.md) — product vision, brand rules, and build scope
+- [`docs/EDITING_GUIDE.md`](docs/EDITING_GUIDE.md) — how to edit copy, services, portfolio, and design tokens
+- [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) — pre-launch tasks before going live
